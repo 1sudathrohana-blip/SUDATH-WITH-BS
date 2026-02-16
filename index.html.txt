@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUDATH ROHANA Tuition Classes | Accounting & Commerce Excellence</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>SUDATH_ROHANA</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#classes" class="nav-link">Classes</a></li>
+                <li><a href="#schedule" class="nav-link">Schedule</a></li>
+                <li><a href="#results" class="nav-link">Results</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">SUDATH ROHANA Tuition Classes</h1>
+            <p class="hero-subtitle">Achieve Excellence in Accounting & Commerce</p>
+            <p class="hero-text">Expert guidance for O/L and A/L students with proven results</p>
+            <a href="#contact" class="btn btn-primary">Enroll Now</a>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About the Teacher</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="profile-image">
+                        <div class="profile-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Sudath Rohana</h3>
+                        <p class="designation">Senior Accounting & Commerce Educator</p>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">2000+</span>
+                                <span class="stat-label">Students Taught</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">95%</span>
+                                <span class="stat-label">Pass Rate</span>
+                            </div>
+                        </div>
+                        <p class="bio">
+                            With over 15 years of dedicated teaching experience, I specialize in making complex accounting 
+                            concepts simple and accessible. My teaching methodology focuses on practical understanding 
+                            combined with exam-oriented preparation. I believe every student has the potential to excel 
+                            with the right guidance and support.
+                        </p>
+                        <div class="qualifications">
+                            <span class="qual-tag"><i class="fas fa-certificate"></i> B.Com Special</span>
+                            <span class="qual-tag"><i class="fas fa-certificate"></i> PGDE</span>
+                            <span class="qual-tag"><i class="fas fa-certificate"></i> Chartered Accountant</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section class="classes" id="classes">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Classes</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Comprehensive programs for every academic level</p>
+            </div>
+            <div class="classes-grid">
+                <div class="class-card">
+                    <div class="class-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>O/L Accounting</h3>
+                    <p>Foundation to advanced level accounting for Ordinary Level students. Covers entire syllabus with past paper discussions.</p>
+                    <ul class="class-features">
+                        <li><i class="fas fa-check"></i> Grade 10 & 11</li>
+                        <li><i class="fas fa-check"></i> Theory + Practical</li>
+                        <li><i class="fas fa-check"></i> Model Papers</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Join Class</a>
+                </div>
+
+                <div class="class-card featured">
+                    <div class="class-badge">Popular</div>
+                    <div class="class-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>A/L Accounting</h3>
+                    <p>Advanced accounting concepts for A/L Commerce students. In-depth analysis and exam strategies.</p>
+                    <ul class="class-features">
+                        <li><i class="fas fa-check"></i> Grade 12 & 13</li>
+                        <li><i class="fas fa-check"></i> Business Studies</li>
+                        <li><i class="fas fa-check"></i> Economics Integration</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Join Class</a>
+                </div>
+
+                <div class="class-card">
+                    <div class="class-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Commerce Classes</h3>
+                    <p>Comprehensive commerce stream preparation including Business Studies, Economics, and Accounting.</p>
+                    <ul class="class-features">
+                        <li><i class="fas fa-check"></i> Full Commerce Stream</li>
+                        <li><i class="fas fa-check"></i> Business Studies</li>
+                        <li><i class="fas fa-check"></i> Economics</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Join Class</a>
+                </div>
+
+                <div class="class-card">
+                    <div class="class-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Revision Classes</h3>
+                    <p>Intensive revision sessions before exams. Focus on important areas and model paper discussions.</p>
+                    <ul class="class-features">
+                        <li><i class="fas fa-check"></i> Pre-Exam Focus</li>
+                        <li><i class="fas fa-check"></i> Past Papers</li>
+                        <li><i class="fas fa-check"></i> Quick Revision</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Join Class</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Class Schedule</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Weekly timetable for all programs</p>
+            </div>
+            <div class="schedule-container">
+                <div class="schedule-table-wrapper">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Monday</th>
+                                <th>Tuesday</th>
+                                <th>Wednesday</th>
+                                <th>Thursday</th>
+                                <th>Friday</th>
+                                <th>Saturday</th>
+                                <th>Sunday</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="time-slot">3:00 PM - 5:00 PM</td>
+                                <td class="class-ol">O/L Accounting</td>
+                                <td class="class-al">A/L Accounting</td>
+                                <td class="class-ol">O/L Accounting</td>
+                                <td class="class-al">A/L Accounting</td>
+                                <td class="class-rev">Revision</td>
+                                <td class="class-com">Commerce</td>
+                                <td class="class-rev">Revision</td>
+                            </tr>
+                            <tr>
+                                <td class="time-slot">5:30 PM - 7:30 PM</td>
+                                <td class="class-al">A/L Accounting</td>
+                                <td class="class-ol">O/L Accounting</td>
+                                <td class="class-com">Commerce</td>
+                                <td class="class-ol">O/L Accounting</td>
+                                <td class="class-al">A/L Accounting</td>
+                                <td class="class-rev">Revision</td>
+                                <td class="class-off">Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="schedule-legend">
+                    <div class="legend-item"><span class="legend-color class-ol"></span> O/L Accounting</div>
+                    <div class="legend-item"><span class="legend-color class-al"></span> A/L Accounting</div>
+                    <div class="legend-item"><span class="legend-color class-com"></span> Commerce</div>
+                    <div class="legend-item"><span class="legend-color class-rev"></span> Revision</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results" id="results">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Results & Achievements</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Our track record of excellence</p>
+            </div>
+            
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>95%</h3>
+                    <p>Overall Pass Rate</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-star"></i>
+                    <h3>50+</h3>
+                    <p>A Grade Students (2023)</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-medal"></i>
+                    <h3>15</h3>
+                    <p>District Rankings</p>
+                </div>
+                <div class="achievement-card">
+                    <i class="fas fa-users"></i>
+                    <h3>2000+</h3>
+                    <p>Success Stories</p>
+                </div>
+            </div>
+
+            <div class="testimonials-section">
+                <h3>What Students Say</h3>
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <p>"Sir's teaching method made accounting so easy to understand. I got an A in O/L thanks to his guidance!"</p>
+                            <div class="testimonial-author">
+                                <strong>Amanda Perera</strong>
+                                <span>O/L Accounting - A Grade</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <p>"The revision classes were incredibly helpful. Sir explains complex concepts in a very simple way."</p>
+                            <div class="testimonial-author">
+                                <strong>Kasun Silva</strong>
+                                <span>A/L Accounting - A Grade</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left quote-icon"></i>
+                            <p>"Best commerce teacher I've ever had. His dedication to students is remarkable. Highly recommended!"</p>
+                            <div class="testimonial-author">
+                                <strong>Dilini Fernando</strong>
+                                <span>District Rank - 3rd Place</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">Get in touch to start your journey</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <h3>Phone</h3>
+                        <p>+94 77 123 4567</p>
+                        <p>+94 71 987 6543</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>123 Education Lane,</p>
+                        <p>Colombo 05, Sri Lanka</p>
+                    </div>
+                    <div class="contact-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Office Hours</h3>
+                        <p>Mon - Sat: 8:00 AM - 7:00 PM</p>
+                        <p>Sunday: 9:00 AM - 1:00 PM</p>
+                    </div>
+                    <a href="https://wa.me/94771234567" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Chat on WhatsApp
+                    </a>
+                </div>
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email (Optional)</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email">
+                        </div>
+                        <div class="form-group">
+                            <label for="classType">Interested Class</label>
+                            <select id="classType" name="classType" required>
+                                <option value="">Select a class</option>
+                                <option value="ol">O/L Accounting</option>
+                                <option value="al">A/L Accounting</option>
+                                <option value="commerce">Commerce Classes</option>
+                                <option value="revision">Revision Classes</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your requirements"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>SUDATH_ROHANA</span>
+                    </div>
+                    <p>Empowering students to achieve excellence in Accounting and Commerce through quality education and dedicated mentorship.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#classes">Classes</a></li>
+                        <li><a href="#schedule">Schedule</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Classes</h3>
+                    <ul class="footer-links">
+                        <li><a href="#classes">O/L Accounting</a></li>
+                        <li><a href="#classes">A/L Accounting</a></li>
+                        <li><a href="#classes">Commerce Stream</a></li>
+                        <li><a href="#classes">Revision Classes</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +94 77 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@sudathrohana.lk</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Colombo, Sri Lanka</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 SUDATH ROHANA Tuition Classes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <i class="fas fa-check-circle"></i>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for contacting us. We will get back to you soon.</p>
+            <button class="btn btn-primary" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
